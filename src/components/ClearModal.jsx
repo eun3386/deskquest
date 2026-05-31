@@ -62,7 +62,7 @@ export default function ClearModal({ show, onNext, onClose, rewardPoints, isAllC
             <span className="text-xl">🎁</span>
             <span className="text-body-md font-body-md text-on-surface">
               {isAllCompleted
-                ? '지수님의 책상 위가 완벽하게 정돈되었습니다!'
+                ? '나의 책상 위가 완벽하게 정돈되었습니다!'
                 : `+${rewardPoints} 포인트가 적립되었습니다.`}
             </span>
           </div>
@@ -71,7 +71,7 @@ export default function ClearModal({ show, onNext, onClose, rewardPoints, isAllC
           <p className="text-body-md font-body-md text-text-muted mb-stack-lg leading-relaxed">
             {isAllCompleted
               ? '3단계 마이크로 습관 퀘스트를 완벽히 완수하셨습니다. 이제 기분 좋은 공간에서 높은 생산성을 느껴 보세요!'
-              : '작은 정리가 지수님의 마음에 5%의 온전한 쉼터를 만들었습니다. 참 잘하셨어요.'}
+              : '작은 정리가 나의 공간에 5%의 온전한 쉼터를 만들었습니다. 참 잘하셨어요.'}
           </p>
 
           {/* Action Button */}

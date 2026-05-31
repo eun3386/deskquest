@@ -105,7 +105,7 @@ export default function App() {
           <span className="material-symbols-outlined text-primary cursor-pointer hover:bg-surface-container transition-colors p-2 rounded-full">
             menu
           </span>
-          <span className="text-body-lg font-semibold text-on-surface">Kim Ji-su</span>
+          <span className="text-body-lg font-semibold text-on-surface">나의 공간</span>
         </div>
         <div className="flex items-center gap-1">
           <span className="text-label-sm font-semibold text-primary-container bg-primary/10 px-3 py-1.5 rounded-full mr-2">

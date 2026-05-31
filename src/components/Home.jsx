@@ -34,14 +34,14 @@ export default function Home({ quests, onToggleQuest, onStartScan }) {
 
         {/* Page Title */}
         <h1 className="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-6">
-          김지수의 워크스페이스
+          나의 워크스페이스
         </h1>
 
         {/* Status Callout Block */}
         <div className="bg-[#F1F1EF] rounded-lg p-stack-md flex items-start gap-3 mb-stack-lg transition-all hover:bg-surface-container-low cursor-default">
           <span className="text-xl">💡</span>
           <p className="font-body-md text-body-md text-on-surface leading-relaxed">
-            오늘 지수님의 미세 정리 퀘스트는{' '}
+            오늘의 미세 정리 퀘스트는{' '}
             <span className="font-semibold text-primary">
               {completedCount}/{quests.length}
             </span>{' '}

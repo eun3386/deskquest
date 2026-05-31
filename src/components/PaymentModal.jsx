@@ -135,7 +135,7 @@ export default function PaymentModal({ show, onClose, onPaymentSuccess }) {
               <div className="space-y-2">
                 <h3 className="font-bold text-headline-lg text-on-surface">사전 예약이 완료되었습니다!</h3>
                 <p className="text-body-md text-text-muted leading-relaxed">
-                  지수님의 첫 번째 <strong>실물 비움버퍼</strong>가 배송팀을 통해 3영업일 이내에 즉시 발송됩니다. 
+                  신청하신 첫 번째 <strong>실물 비움버퍼</strong>가 배송팀을 통해 3영업일 이내에 즉시 발송됩니다. 
                   <br /><br />
                   비움버퍼가 집에 도착하기 전, 아래 버튼을 눌러 미세 정리를 가볍게 미리 연습해 보세요.
                 </p>
